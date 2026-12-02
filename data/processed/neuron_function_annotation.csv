@@ -1,0 +1,145 @@
+class,function,function_group,structure,anatomy,source,note
+ADA,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,interneuron; mechanosensory integration (nose touch) feeding into locomotion command circuit
+ADE,head navigation,head,,head,WormAtlas; Sawin et al. 2000 Neuron,dopaminergic mechanosensory; basal slowing / head-region mechanosensation
+ADF,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann & Horvitz 1991 Neuron,amphid chemosensory (serotonergic); dauer and food sensing
+ADL,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Troemel et al. 1995 Cell,amphid chemosensory; nociceptive odorant avoidance
+AFD,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Mori & Ohshima 1995 Nature,amphid thermosensory; thermotaxis (evaluation of environmental cue)
+AIA,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Gray et al. 2005 PNAS,amphid first-layer interneuron
+AIB,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Gray et al. 2005 PNAS,amphid first-layer interneuron; pirouette decision
+AIM,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Cook2019_SI4,amphid-associated interneuron
+AIN,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Cook2019_SI4,amphid-associated interneuron
+AIY,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Gray et al. 2005 PNAS,amphid first-layer interneuron; thermotaxis and chemotaxis
+AIZ,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Gray et al. 2005 PNAS,amphid interneuron; chemotaxis and thermotaxis
+ALA,sleep,sleep,,head,WormAtlas; Van Buskirk & Sternberg 2007 Nat Neurosci,stress-induced sleep
+ALM,locomotion,locomotion,,body,WormAtlas; Chalfie et al. 1985 J Neurosci,anterior touch receptor; touch-evoked locomotion
+ALN,head navigation,head,,head,WormAtlas; Cook2019_SI4,oxygen-sensing / head sensory neuron with sublateral process
+AQR,chemosensory evaluation,chemosensory,,head,WormAtlas; Coates & de Bono 2002 Nature,oxygen sensing (aggregation)
+AS,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,ventral cord cholinergic motor neuron
+ASE,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann & Horvitz 1991 Neuron,amphid chemosensory; salt chemotaxis
+ASG,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann & Horvitz 1991 Neuron,amphid chemosensory
+ASH,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Kaplan & Horvitz 1993 PNAS,amphid polymodal nociceptor; avoidance
+ASI,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann & Horvitz 1991 Neuron,amphid chemosensory; dauer and food sensing
+ASJ,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann & Horvitz 1991 Neuron,amphid chemosensory; dauer exit
+ASK,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann & Horvitz 1991 Neuron,amphid chemosensory; pheromone sensing
+AUA,chemosensory evaluation,chemosensory,,head,WormAtlas; Cook2019_SI4,oxygen/CO2 circuit interneuron
+AVA,locomotion,locomotion,,head,WormAtlas; Chalfie et al. 1985 J Neurosci,backward locomotion command interneuron
+AVB,locomotion,locomotion,,head,WormAtlas; Chalfie et al. 1985 J Neurosci,forward locomotion command interneuron
+AVD,locomotion,locomotion,,head,WormAtlas; Chalfie et al. 1985 J Neurosci,backward locomotion command interneuron
+AVE,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,backward locomotion command interneuron
+AVF,egg laying,reproductive,,head,WormAtlas; Cook2019_SI4,interneuron associated with egg-laying circuit
+AVG,locomotion,locomotion,,ventral cord,WormAtlas; Cook2019_SI4,ventral cord pioneer interneuron
+AVH,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,interneuron with ventral cord processes
+AVJ,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,interneuron with ventral cord processes
+AVK,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,interneuron; locomotion state (FLP-1)
+AVL,defecation,posterior,,ventral cord,WormAtlas; McIntire et al. 1993 Nature,GABAergic; enteric muscle contraction
+AVM,locomotion,locomotion,,body,WormAtlas; Chalfie et al. 1985 J Neurosci,anterior touch receptor
+AWA,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann et al. 1993 Cell,amphid olfactory
+AWB,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Troemel et al. 1997 Cell,amphid olfactory (repellents)
+AWC,chemosensory evaluation,chemosensory,amphid,head,WormAtlas; Bargmann et al. 1993 Cell,amphid olfactory
+BAG,chemosensory evaluation,chemosensory,,head,WormAtlas; Hallem & Sternberg 2008 PNAS,CO2/O2 sensing
+BDU,locomotion,locomotion,,body,WormAtlas; Cook2019_SI4,interneuron; touch circuit associated
+CA,mating execution,mating,ventral cord,ventral cord,WormAtlas; Cook2019_SI4; Jarrell et al. 2012,male-specific ventral cord neuron (CA) of the copulation circuit
+CEM,mating scanning,mating,,head,WormAtlas; White et al. 2007 Curr Biol,male-specific cephalic sensory; pheromone-directed mate search
+CEP,head navigation,head,labial/cephalic,head,WormAtlas; Sawin et al. 2000 Neuron,cephalic dopaminergic mechanosensory; slowing and head mechanosensation
+CP,mating execution,mating,ventral cord,ventral cord,WormAtlas; Loer & Kenyon 1993 J Neurosci,male-specific serotonergic ventral cord motor neurons; turning during copulation
+DA,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,backward locomotion motor neuron
+DB,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,forward locomotion motor neuron
+DD,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,GABAergic dorsal motor neuron
+DVA,locomotion,locomotion,,tail,WormAtlas; Li et al. 2006 Nature,proprioceptive interneuron; locomotion
+DVB,defecation,posterior,,tail,WormAtlas; McIntire et al. 1993 Nature,GABAergic; enteric muscle contraction; spicule protraction in male
+DVC,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron projecting to ring
+DVE,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+DVF,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+DX,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron (pre-anal ganglion)
+EF,mating scanning,mating,,tail,WormAtlas; Jarrell et al. 2012 Science; Gendrel et al. 2016,male-specific GABAergic interneurons receiving ray input
+FLP,locomotion,locomotion,,head,WormAtlas; Kaplan & Horvitz 1993 PNAS,harsh head touch; escape locomotion
+HOA,mating execution,mating,,tail,WormAtlas; Liu & Sternberg 1995 Neuron,hook sensory; vulva location
+HOB,mating execution,mating,,tail,WormAtlas; Liu & Sternberg 1995 Neuron,hook sensory; vulva location
+HSN,egg laying,reproductive,,body,WormAtlas; Trent et al. 1983 Genetics,hermaphrodite-specific egg-laying motor neuron
+IL1,head navigation,head,labial/cephalic,head,WormAtlas; Hart et al. 1995 Nature,inner labial mechanosensory / motor; head withdrawal and foraging
+IL2,head navigation,head,labial/cephalic,head,WormAtlas; Cook2019_SI4,inner labial sensory; head-region sensation (nictation)
+LUA,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron relaying posterior touch
+MCM,mating scanning,mating,,head,WormAtlas; Sammut et al. 2015 Nature,male-specific glia-derived interneurons; sex-specific learning / mate search
+OLL,head navigation,head,labial/cephalic,head,WormAtlas; Cook2019_SI4,outer labial mechanosensory
+OLQ,head navigation,head,labial/cephalic,head,WormAtlas; Hart et al. 1995 Nature,outer labial mechanosensory; foraging and head withdrawal
+PCA,mating execution,mating,,tail,WormAtlas; Liu & Sternberg 1995 Neuron,postcloacal sensilla; vulva location and spicule insertion
+PCB,mating execution,mating,,tail,WormAtlas; Liu & Sternberg 1995 Neuron,postcloacal sensilla; vulva location and spicule insertion
+PCC,mating execution,mating,,tail,WormAtlas; Liu & Sternberg 1995 Neuron,postcloacal sensilla; vulva location and spicule insertion
+PDA,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,posterior motor neuron
+PDB,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,posterior motor neuron
+PDC,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+PDE,locomotion,locomotion,,body,WormAtlas; Sawin et al. 2000 Neuron,dopaminergic mechanosensory; slowing
+PGA,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+PHA,chemosensory evaluation,chemosensory,phasmid,tail,WormAtlas; Hilliard et al. 2002 Curr Biol,phasmid chemosensory; avoidance modulation
+PHB,chemosensory evaluation,chemosensory,phasmid,tail,WormAtlas; Hilliard et al. 2002 Curr Biol,phasmid chemosensory; avoidance modulation
+PHC,locomotion,locomotion,phasmid,tail,WormAtlas; Serrano-Saiz et al. 2017 Curr Biol.,tail sensory/interneuron; thermal harsh touch (hermaphrodite); mating role in male
+PHD,mating scanning,mating,phasmid,tail,WormAtlas; Molina-Garcia et al. 2020 eLife,male-specific phasmid-associated sensory neuron
+PLM,locomotion,locomotion,,tail,WormAtlas; Chalfie et al. 1985 J Neurosci,posterior touch receptor
+PLN,head navigation,head,,body,WormAtlas; Cook2019_SI4,sublateral sensory neuron paired with ALN
+PQR,chemosensory evaluation,chemosensory,,tail,WormAtlas; Coates & de Bono 2002 Nature,oxygen sensing
+PVC,locomotion,locomotion,,tail,WormAtlas; Chalfie et al. 1985 J Neurosci,forward locomotion command interneuron
+PVD,nociception,nociception,,body,WormAtlas; Way & Chalfie 1989 Genes Dev,harsh touch / cold nociceptor
+PVM,locomotion,locomotion,,body,WormAtlas; Chalfie et al. 1985 J Neurosci,posterior touch receptor
+PVN,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron with ventral cord process
+PVP,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron; ventral cord pioneer
+PVQ,chemosensory evaluation,chemosensory,,tail,WormAtlas; Cook2019_SI4,tail interneuron relaying phasmid input
+PVR,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron
+PVT,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron; ventral cord guidance
+PVV,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail motor neuron
+PVW,locomotion,locomotion,,tail,WormAtlas; Cook2019_SI4,tail interneuron
+PVX,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+PVY,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+PVZ,mating execution,mating,,tail,WormAtlas; Jarrell et al. 2012 Science,male-specific tail interneuron
+R1A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory; mate contact response and turning
+R1B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R2A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R2B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R3A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R3B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R4A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R4B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R5A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R5B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R6A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R6B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R7A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R7B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R8A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R8B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R9A,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+R9B,mating scanning,mating,ray,tail,WormAtlas; Liu & Sternberg 1995 Neuron,ray sensory
+RIA,head navigation,head,,head,WormAtlas; Hendricks et al. 2012 Nature,head steering interneuron
+RIB,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,interneuron; locomotion speed
+RIC,head navigation,head,,head,WormAtlas; Cook2019_SI4,octopaminergic interneuron
+RID,locomotion,locomotion,,head,WormAtlas; Lim et al. 2016 eLife,forward locomotion modulation
+RIF,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,ring interneuron with ventral cord input
+RIG,head navigation,head,,head,WormAtlas; Cook2019_SI4,ring interneuron
+RIH,head navigation,head,,head,WormAtlas; Cook2019_SI4,serotonergic ring interneuron
+RIM,locomotion,locomotion,,head,WormAtlas; Alkema et al. 2005 Neuron,tyraminergic; reversal / head movement suppression
+RIP,head navigation,head,,head,WormAtlas; Cook2019_SI4,ring-pharynx interneuron
+RIR,chemosensory evaluation,chemosensory,,head,WormAtlas; Cook2019_SI4,ring interneuron receiving amphid input
+RIS,sleep,sleep,,head,WormAtlas; Turek et al. 2013 Curr Biol,sleep-active GABAergic interneuron
+RIV,head navigation,head,,head,WormAtlas; Gray et al. 2005 PNAS,ring motor / interneuron; omega-turn head bending
+RMD,head navigation,head,,head,WormAtlas; Hart et al. 1995 Nature,head motor neuron
+RME,head navigation,head,,head,WormAtlas; McIntire et al. 1993 Nature,GABAergic head motor neuron
+RMF,head navigation,head,,head,WormAtlas; Cook2019_SI4,ring motor neuron
+RMG,head navigation,head,,head,WormAtlas; Macosko et al. 2009 Nature,hub interneuron for aggregation / social behaviour
+RMH,head navigation,head,,head,WormAtlas; Cook2019_SI4,ring motor neuron
+SAA,head navigation,head,,head,WormAtlas; Gray et al. 2005 PNAS,head proprioceptive / steering interneuron
+SAB,locomotion,locomotion,,head,WormAtlas; Cook2019_SI4,motor neuron to head muscles and anterior cord
+SDQ,locomotion,locomotion,,body,WormAtlas; Cook2019_SI4,oxygen / locomotion interneuron
+SIA,head navigation,head,,head,WormAtlas; Cook2019_SI4,sublateral motor neuron
+SIB,head navigation,head,,head,WormAtlas; Cook2019_SI4,sublateral motor neuron
+SMB,head navigation,head,,head,WormAtlas; Gray et al. 2005 PNAS,sublateral head motor neuron; steering amplitude
+SMD,head navigation,head,,head,WormAtlas; Gray et al. 2005 PNAS,sublateral head motor neuron; steering
+SPC,mating execution,mating,,tail,WormAtlas; Garcia et al. 2001 Neuron,spicule sensory-motor; spicule insertion
+SPD,mating execution,mating,,tail,WormAtlas; Garcia et al. 2001 Neuron,spicule sensory; insertion
+SPV,mating execution,mating,,tail,WormAtlas; Garcia et al. 2001 Neuron,spicule sensory; ejaculation
+URA,head navigation,head,labial/cephalic,head,WormAtlas; Cook2019_SI4,head motor neuron (labial)
+URB,head navigation,head,labial/cephalic,head,WormAtlas; Cook2019_SI4,head interneuron
+URX,chemosensory evaluation,chemosensory,,head,WormAtlas; Coates & de Bono 2002 Nature,oxygen sensing
+URY,head navigation,head,labial/cephalic,head,WormAtlas; Cook2019_SI4,head sensory neuron
+VA,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,backward locomotion motor neuron
+VB,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,forward locomotion motor neuron
+VC,egg laying,reproductive,ventral cord,ventral cord,WormAtlas; Trent et al. 1983 Genetics,hermaphrodite-specific egg-laying motor neuron
+VD,locomotion,locomotion,ventral cord,ventral cord,WormAtlas; White et al. 1986,GABAergic ventral motor neuron

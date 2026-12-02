@@ -1,0 +1,370 @@
+neuron,neurotransmitter,source_annotation,source,gaba_containing,gaba_primary,sign_strict,sign_inclusive
+ADAL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ADAR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ADEL,DA,DA,Pereira2015_Table2,False,False,1,1
+ADER,DA,DA,Pereira2015_Table2,False,False,1,1
+ADFL,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+ADFR,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+ADLL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ADLR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AFDL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AFDR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AIAL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AIAR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AIBL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AIBR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AIML,Glu & 5HT,Glu & 5HT,Pereira2015_Table2,False,False,1,1
+AIMR,Glu & 5HT,Glu & 5HT,Pereira2015_Table2,False,False,1,1
+AINL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AINR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AIYL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AIYR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AIZL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AIZR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ALA,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+ALML,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ALMR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ALNL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+ALNR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AQR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AS01,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS02,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS03,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS04,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS05,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS06,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS07,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS08,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS09,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS10,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AS11,ACh,ACh,Pereira2015_Table2,False,False,1,1
+ASEL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASER,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASGL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASGR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASHL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASHR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASIL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+ASIR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+ASJL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+ASJR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+ASKL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+ASKR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AUAL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AUAR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AVAL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVAR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVBL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVBR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVDL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVDR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVEL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVER,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVFL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVFR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVG,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AVHL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVHR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVJL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVJR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVKL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVKR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AVL,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+AVM,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AWAL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AWAR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+AWBL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AWBR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+AWCL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+AWCR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+BAGL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+BAGR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+BDUL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+BDUR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+CA02,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA03,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA04,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA05,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA06,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA07,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA08,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CA09,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CEMDL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CEMDR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CEMVL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CEMVR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CEPDL,DA,DA,Pereira2015_Table2,False,False,1,1
+CEPDR,DA,DA,Pereira2015_Table2,False,False,1,1
+CEPVL,DA,DA,Pereira2015_Table2,False,False,1,1
+CEPVR,DA,DA,Pereira2015_Table2,False,False,1,1
+CP01,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP02,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP03,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP04,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP05,Glu & 5HT,Glutamatergic & Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP06,Glu & 5HT,Glutamatergic & Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP07,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP08,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+CP09,ACh & GABA,Cholinergic & GABA,SerranoSaiz2017Genetics_TableS1,True,False,1,-1
+DA01,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA02,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA03,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA04,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA05,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA06,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA07,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA08,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DA09,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB01,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB02,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB03,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB04,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB05,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB06,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DB07,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DD01,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DD02,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DD03,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DD04,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DD05,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DD06,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DVA,ACh,ACh,Pereira2015_Table2,False,False,1,1
+DVB,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+DVC,Glu,Glu,Pereira2015_Table2,False,False,1,1
+DVE,Unknown,Unknown (orphan),SerranoSaiz2017Genetics_TableS1,False,False,1,1
+DVF,Unknown,Unknown (orphan),SerranoSaiz2017Genetics_TableS1,False,False,1,1
+DX1,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+DX2,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+DX3,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+EF1,GABA,GABA,SerranoSaiz2017Genetics_TableS1,True,True,-1,-1
+EF2,GABA,GABA,SerranoSaiz2017Genetics_TableS1,True,True,-1,-1
+EF3,GABA,GABA,SerranoSaiz2017Genetics_TableS1,True,True,-1,-1
+FLPL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+FLPR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+HOA,Glu & Tyramine,Glutamatergic & Tyraminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+HOB,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+HSNL,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+HSNR,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+IL1DL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+IL1DR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+IL1L,Glu,Glu,Pereira2015_Table2,False,False,1,1
+IL1R,Glu,Glu,Pereira2015_Table2,False,False,1,1
+IL1VL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+IL1VR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+IL2DL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+IL2DR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+IL2L,ACh,ACh,Pereira2015_Table2,False,False,1,1
+IL2R,ACh,ACh,Pereira2015_Table2,False,False,1,1
+IL2VL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+IL2VR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+LUAL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+LUAR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+MCML,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+MCMR,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+OLLL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+OLLR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+OLQDL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+OLQDR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+OLQVL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+OLQVR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PCAL,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PCAR,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PCBL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PCBR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PCCL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PCCR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PDA,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PDB,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PDC,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PDEL,DA,DA,Pereira2015_Table2,False,False,1,1
+PDER,DA,DA,Pereira2015_Table2,False,False,1,1
+PGA,ACh & 5HT,Cholinergic & Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PHAL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PHAR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PHBL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PHBR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PHCL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PHCR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PHDL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PHDR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PLML,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PLMR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PLNL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PLNR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PQR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PVCL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PVCR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PVDL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PVDR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PVM,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+PVNL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PVNR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PVPL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PVPR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+PVQL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PVQR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PVR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+PVT,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+PVV,ACh & Glu,Cholinergic & Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PVWL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+PVWR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+PVX,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PVY,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+PVZ,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R1AL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R1AR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R1BL,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R1BR,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R2AL,ACh & GABA,Cholinergic & GABA,SerranoSaiz2017Genetics_TableS1,True,False,1,-1
+R2AR,ACh & GABA,Cholinergic & GABA,SerranoSaiz2017Genetics_TableS1,True,False,1,-1
+R2BL,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R2BR,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R3AL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R3AR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R3BL,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R3BR,5HT,Serotonergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R4AL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R4AR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R4BL,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R4BR,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R5AL,Glu & DA,Glutamatergic & Dopaminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R5AR,Glu & DA,Glutamatergic & Dopaminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R5BL,Unknown,Unknown (orphan),SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R5BR,Unknown,Unknown (orphan),SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R6AL,ACh & GABA,Cholinergic & GABA,SerranoSaiz2017Genetics_TableS1,True,False,1,-1
+R6AR,ACh & GABA,Cholinergic & GABA,SerranoSaiz2017Genetics_TableS1,True,False,1,-1
+R6BL,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R6BR,Glu,Glutamatergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R7AL,DA,Dopaminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R7AR,DA,Dopaminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R7BL,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R7BR,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R8AL,ACh & Tyramine,Cholinergic & Tyraminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R8AR,ACh & Tyramine,Cholinergic & Tyraminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R8BL,ACh & Tyramine,Cholinergic & Tyraminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R8BR,ACh & Tyramine,Cholinergic & Tyraminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R9AL,Glu & DA,Glutamatergic & Dopaminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R9AR,Glu & DA,Glutamatergic & Dopaminergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+R9BL,GABA & 5HT,GABA & Serotonergic,SerranoSaiz2017Genetics_TableS1,True,True,-1,-1
+R9BR,GABA & 5HT,GABA & Serotonergic,SerranoSaiz2017Genetics_TableS1,True,True,-1,-1
+RIAL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+RIAR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+RIBL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RIBR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RICL,Octopamine,Octopamine,Pereira2015_Table2,False,False,1,1
+RICR,Octopamine,Octopamine,Pereira2015_Table2,False,False,1,1
+RID,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+RIFL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RIFR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RIGL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+RIGR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+RIH,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+RIML,Glu & Tyramine,Glu & Tyramine,Pereira2015_Table2,False,False,1,1
+RIMR,Glu & Tyramine,Glu & Tyramine,Pereira2015_Table2,False,False,1,1
+RIPL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+RIPR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+RIR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RIS,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+RIVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RIVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMDDL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMDDR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMDL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMDR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMDVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMDVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMED,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+RMEL,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+RMER,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+RMEV,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+RMFL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMFR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMGL,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+RMGR,Unknown,Unknown (orphan),Pereira2015_Table2,False,False,1,1
+RMHL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+RMHR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SAADL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SAADR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SAAVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SAAVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SABD,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SABVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SABVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SDQL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SDQR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIADL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIADR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIAVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIAVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIBDL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIBDR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIBVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SIBVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMBDL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMBDR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMBVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMBVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMDDL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMDDR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMDVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SMDVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+SPCL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+SPCR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+SPDL,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+SPDR,Unknown,Orphan,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+SPVL,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+SPVR,ACh,Cholinergic,SerranoSaiz2017Genetics_TableS1,False,False,1,1
+URADL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URADR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URAVL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URAVR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URBL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URBR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URXL,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URXR,ACh,ACh,Pereira2015_Table2,False,False,1,1
+URYDL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+URYDR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+URYVL,Glu,Glu,Pereira2015_Table2,False,False,1,1
+URYVR,Glu,Glu,Pereira2015_Table2,False,False,1,1
+VA01,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA02,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA03,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA04,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA05,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA06,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA07,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA08,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA09,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA10,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA11,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VA12,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB01,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB02,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB03,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB04,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB05,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB06,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB07,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB08,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB09,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB10,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VB11,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VC01,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VC02,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VC03,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VC04,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+VC05,ACh & 5HT,ACh & 5HT,Pereira2015_Table2,False,False,1,1
+VC06,ACh,ACh,Pereira2015_Table2,False,False,1,1
+VD01,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD02,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD03,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD04,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD05,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD06,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD07,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD08,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD09,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD10,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD11,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD12,GABA,GABA,Pereira2015_Table2,True,True,-1,-1
+VD13,GABA,GABA,Pereira2015_Table2,True,True,-1,-1

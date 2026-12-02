@@ -1,0 +1,560 @@
+neuron,si4_celltype,si4_sheet,si4_category,source,fclass
+ASJL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASJR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASKL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASKR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASGL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASGR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASIL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASIR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AFDL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AFDR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AWAL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AWAR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AWBL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AWBR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AWCL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+AWCR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASEL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASER,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ADFL,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ADFR,sensory,sex-shared,SN6,Cook2019_SI4:sex-shared,sensory
+ASHL,sensory,sex-shared,SN5,Cook2019_SI4:sex-shared,sensory
+ASHR,sensory,sex-shared,SN5,Cook2019_SI4:sex-shared,sensory
+ADLL,sensory,sex-shared,SN5,Cook2019_SI4:sex-shared,sensory
+ADLR,sensory,sex-shared,SN5,Cook2019_SI4:sex-shared,sensory
+BAGL,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+BAGR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+URXL,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+URXR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+ALNL,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+ALNR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+PLNL,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+PLNR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+SDQL,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+SDQR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+AQR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+PQR,sensory,sex-shared,SN4,Cook2019_SI4:sex-shared,sensory
+ADEL,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+ADER,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PDEL,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PDER,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+ALML,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+ALMR,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+AVM,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PVM,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PLML,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PLMR,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+FLPL,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+FLPR,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+DVA,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PVDL,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PVDR,sensory,sex-shared,SN3,Cook2019_SI4:sex-shared,sensory
+PHAL,sensory,sex-shared,SN2,Cook2019_SI4:sex-shared,sensory
+PHAR,sensory,sex-shared,SN2,Cook2019_SI4:sex-shared,sensory
+PHBL,sensory,sex-shared,SN2,Cook2019_SI4:sex-shared,sensory
+PHBR,sensory,sex-shared,SN2,Cook2019_SI4:sex-shared,sensory
+PHCL,sensory,sex-shared,SN2,Cook2019_SI4:sex-shared,sensory
+PHCR,sensory,sex-shared,SN2,Cook2019_SI4:sex-shared,sensory
+IL2DL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL2DR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL2L,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL2R,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL2VL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL2VR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+CEPDL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+CEPDR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+CEPVL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+CEPVR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+OLQDL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+OLQDR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+OLQVL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+OLQVR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+URYDL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+URYDR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+URYVL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+URYVR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+OLLL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+OLLR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL1DL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL1DR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL1L,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL1R,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL1VL,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+IL1VR,sensory,sex-shared,SN1,Cook2019_SI4:sex-shared,sensory
+AIML,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIMR,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+AINL,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+AINR,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIH,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+URBL,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+URBR,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIR,interneuron,sex-shared,category 4 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVQL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVQR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+ALA,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+BDUL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+BDUR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIYL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIYR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIAL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIAR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AUAL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AUAR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIZL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIZR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIS,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+ADAL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+ADAR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIFL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIFR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVFL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVFR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVHL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVHR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVPL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVPR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVNL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVNR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVG,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+LUAL,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+LUAR,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+DVB,interneuron,sex-shared,layer 3 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIBL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIBR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIBL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AIBR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIGL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIGR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RMGL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RMGR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RICL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RICR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+SAADR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+SAAVL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+SAADL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+SAAVR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RMFL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RMFR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVKL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVKR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+DVC,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVJR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVJL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVT,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVDL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVDR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVWL,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVWR,interneuron,sex-shared,layer 2 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIAL,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIAR,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIML,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIMR,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVEL,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVER,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+RID,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVBL,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVBR,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVAL,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+AVAR,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVCL,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+PVCR,interneuron,sex-shared,layer 1 interneuron,Cook2019_SI4:sex-shared,interneuron
+RIPL,interneuron,sex-shared,linker to pharynx,Cook2019_SI4:sex-shared,interneuron
+RIPR,interneuron,sex-shared,linker to pharynx,Cook2019_SI4:sex-shared,interneuron
+RMEL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMER,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMED,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMEV,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+URADL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+URADR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+URAVL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+URAVR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMDDL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMDDR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMDL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMDR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMDVL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMDVR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMHL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RMHR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RIVL,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+RIVR,motorneuron,sex-shared,head motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SABD,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SABVL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SABVR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMDDL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMDDR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMDVL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMDVR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMBDL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMBDR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMBVL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SMBVR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIBDL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIBDR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIBVL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIBVR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIADL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIADR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIAVL,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+SIAVR,motorneuron,sex-shared,sublateral motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA07,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA08,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DA09,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+PDA,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DB07,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS07,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS08,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS09,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS10,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+AS11,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+PDB,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DD01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DD02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DD03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DD04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DD05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+DD06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA07,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA08,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA09,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA10,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA11,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VA12,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB07,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB08,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB09,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB10,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VB11,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD01,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD02,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD03,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD04,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD05,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD06,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD07,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD08,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD09,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD10,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD11,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD12,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+VD13,motorneuron,sex-shared,ventral cord motor neuron,Cook2019_SI4:sex-shared,motorneuron
+dBWML1,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML2,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML3,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML4,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML5,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML6,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML7,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR1,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR2,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR3,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR4,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR5,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR6,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR7,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML1,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML2,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML3,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML4,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML5,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML6,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML7,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR1,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR2,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR3,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR4,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR5,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR6,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR7,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML8,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML9,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML10,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML11,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML12,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML13,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML14,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML15,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML16,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML17,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML18,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML19,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML20,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML21,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML22,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML23,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWML24,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR8,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR9,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR10,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR11,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR12,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR13,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR14,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR15,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR16,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR17,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR18,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR19,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR20,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR21,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR22,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR23,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+dBWMR24,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML8,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML9,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML10,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML11,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML12,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML13,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML14,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML15,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML16,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML17,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML18,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML19,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML20,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML21,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML22,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWML23,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR8,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR9,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR10,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR11,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR12,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR13,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR14,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR15,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR16,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR17,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR18,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR19,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR20,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR21,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR22,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR23,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+vBWMR24,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+CEPshDL,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+CEPshDR,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+CEPshVL,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+CEPshVR,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+GLRDL,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+GLRDR,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+GLRL,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+GLRR,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+GLRVL,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+GLRVR,glial,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+CANL,neuron,sex-shared,endorgan,Cook2019_SI4:sex-shared,unclassified
+CANR,neuron,sex-shared,endorgan,Cook2019_SI4:sex-shared,unclassified
+exc_gl,excretory,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+hmc,head mesodermal cell,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+hyp,hypodermis,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+int,intestine,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+mu_intL,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+mu_intR,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+mu_anal,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+mu_sphincter,muscle,sex-shared,endorgan,Cook2019_SI4:sex-shared,non-neuronal
+HSNR,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+VC01,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+VC02,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+VC03,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+VC04,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+VC05,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+VC06,motorneuron,herm-specific,,Cook2019_SI4:herm-specific,motorneuron
+um2aL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um2aR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um1aL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um1aR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um1pL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um1pR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um2pL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+um2pR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm2aL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm2aR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm1aL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm1aR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm1pL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm1pR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm2pL,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+vm2pR,sex muscle,herm-specific,,Cook2019_SI4:herm-specific,non-neuronal
+CEMDL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+CEMDR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+CEMVL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+CEMVR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+MCML,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+MCMR,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+R1AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R1AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R1BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R1BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R2AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R2AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R2BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R2BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R3AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R3AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R3BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R3BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R4AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R4AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R4BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R4BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R5AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R5AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R5BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R5BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R6AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R6AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R6BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R6BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R7AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R7AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R7BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R7BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R8AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R8AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R8BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R8BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R9AL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R9AR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R9BL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+R9BR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PHDL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PHDR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+HOA,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+HOB,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PCAL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PCAR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PCBL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PCBR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PCCL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PCCR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+SPCL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+SPCR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+SPDL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+SPDR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+SPVL,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+SPVR,sensory neuron,male-specific,,Cook2019_SI4:male-specific,sensory
+PVV,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+PVX,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+PVY,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+PVZ,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+DVE,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+DVF,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+DX1,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+DX2,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+DX3,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+EF1,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+EF2,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+EF3,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+PDC,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+PGA,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA01,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA02,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA03,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA04,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA05,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA06,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA07,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA08,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CA09,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP00,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP01,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP02,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP03,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP04,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP05,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP06,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP07,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP08,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+CP09,interneuron,male-specific,,Cook2019_SI4:male-specific,interneuron
+dglL1,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglL2,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglL3,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglL4,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglL5,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglL6,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglL7,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR1,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR2,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR3,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR4,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR5,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR6,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR7,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dglR8,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+aobL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+aobR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+pobL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+pobR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+gecL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+gecR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+grtL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+grtR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+cdlL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+cdlR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+ailL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+ailR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+pilL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+pilR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+polL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+polR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dspL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dspR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+vspL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+vspR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dsrL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+dsrR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+vsrL,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+vsrR,muscle,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+gonad,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R1shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R1shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R2shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R2shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R3shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R3shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R4shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R4shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R5shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R5shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R6shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R6shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R7shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R7shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R8shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R8shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R9shL,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
+R9shR,endorgan,male-specific,,Cook2019_SI4:male-specific,non-neuronal
